@@ -1,6 +1,12 @@
-import random as rd
+"""
+Par Mika Franche
+2025/09/3
+Devineur de nombres
+"""
+
+import random
 min, max = 0, 1000
-number = rd.randint(min, max)
+number = random.randint(min, max)
 
 print(f"J'ai choisi au hasard entre {min} et {max}")
 print("Essayez et souffrez...")
